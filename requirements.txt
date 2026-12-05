@@ -1,0 +1,48 @@
+
+# Product Review Sentiment Analysis
+
+## Project Overview
+An NLP-based machine learning project that classifies
+e-commerce customer reviews into Positive, Negative
+and Neutral sentiment.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- TF-IDF
+- Logistic Regression
+- Joblib
+- Matplotlib
+- Seaborn
+
+## Dataset
+Flipkart Product Reviews Dataset from Kaggle.
+
+## Model Architecture
+1. Data Collection
+2. Data Preprocessing
+3. Sentiment Label Generation
+4. TF-IDF Vectorization
+5. Logistic Regression
+6. Model Evaluation
+7. Sentiment Prediction
+
+## Training Command
+
+python -m src.train
+
+## Prediction Command
+
+python -m src.predict "Excellent product quality"
+
+## Sentiment Classes
+- Positive
+- Negative
+- Neutral
+
+## Future Development
+A Streamlit web application will be developed
+to provide a graphical interface for sentiment
+prediction and product review analysis.

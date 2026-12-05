@@ -1,0 +1,20 @@
+{
+    "model_name": "TF-IDF + Logistic Regression",
+    "dataset_file": "reviews_preprocessed.csv",
+    "usable_records": 111228,
+    "training_records": 88982,
+    "testing_records": 22246,
+    "test_accuracy": 0.9465971410590668,
+    "sentiment_labels": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "rating_mapping": {
+        "1-2": "negative",
+        "3": "neutral",
+        "4-5": "positive"
+    },
+    "random_state": 42,
+    "test_size": 0.2
+}
